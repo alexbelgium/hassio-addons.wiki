@@ -18,7 +18,12 @@ Portainer can be used to execute custom commands in a docker container.
 - There is no impact of installing, or running portainer
 - Installing manually a custom container will modify your HA status to an unsupported/unhealthy state. You will be blocked from upgrading Home Assistant and upgrading any Add-ons you may have. Stopping this custom container will reset the normal status
 
-# Further reference
+# Tips and tricks
+
+## Reset database
+Just change the password in your addon options and the database will be reset
+
+## Further reference
 - Here is a full guide on using it : https://codeopolis.com/posts/beginners-guide-to-portainer/
 - Old page on the HA community forum about portainer : https://community.home-assistant.io/t/home-assistant-community-add-on-portainer
 
