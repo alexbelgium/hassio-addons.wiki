@@ -1,4 +1,4 @@
-Portainer can be used to execute custom commands in a docker container.
+Portainer can be used to execute custom commands in a docker container. It is an open-source lightweight management UI which allows you to easily manage a Docker host(s) or Docker swarm clusters.
 
 # Quick start
 - Add my repository using this link
