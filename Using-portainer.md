@@ -26,8 +26,13 @@ Just change the password in your addon options and the database will be reset
 ## Timeout of 60s
 The addon includes a very long timeout. However, if you use another layer of proxy such as the addon nginx proxy manager, it will default to a timeout of 60s. You'll have to adapt the proxy layer to increase timeout. More details here : https://github.com/portainer/portainer/issues/2953#issuecomment-1235795256
 
-## File editor
+## Default file editors
+
+### Vim
 Vim is included by default. Here is a quick guide : https://eastmanreference.com/a-quick-start-guide-for-beginners-to-the-vim-text-editor
+
+### Micro
+Micro is a simple alternative for people coming from windows : https://github.com/zyedidia/micro/blob/master/runtime/help/help.md
 
 ## Further reference
 - Here is a full guide on using it : https://codeopolis.com/posts/beginners-guide-to-portainer/
