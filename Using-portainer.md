@@ -30,5 +30,8 @@ The addon includes a very long timeout. However, if you use another layer of pro
 - Here is a full guide on using it : https://codeopolis.com/posts/beginners-guide-to-portainer/
 - Old page on the HA community forum about portainer : https://community.home-assistant.io/t/home-assistant-community-add-on-portainer
 
+## File editor
+Vim is included by default. Here is a quick guide : https://eastmanreference.com/a-quick-start-guide-for-beginners-to-the-vim-text-editor
+
 [repository-badge]: https://img.shields.io/badge/Add%20repository%20to%20my-Home%20Assistant-41BDF5?logo=home-assistant&style=for-the-badge
 [repository-url]: https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Falexbelgium%2Fhassio-addons
