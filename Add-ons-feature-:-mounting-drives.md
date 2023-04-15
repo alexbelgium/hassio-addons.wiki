@@ -27,8 +27,20 @@ This drive is only mounted within the addon. It won't be available to other add-
 # SMB drives mount
 Add-ons that support this option have the `networkdisks` option.
 
-
+## How to fill options
 networkdisks: "//SERVER/SHARE" # optional, list of smb servers to mount, separated by commas
 cifsusername: "username" # optional, smb username, same for all smb shares
 cifspassword: "password" # optional, smb password
-cifsdomain: "domain" # optional, allow setting the domain for the smb share
+cifsdomain: "domain" # optional, allow setting the domain for the smb share 
+
+## How to use mounted drive
+The drive will be mounted on /mnt/DISKNAME. DISKNAME represents the last folder in the smb mount. The precise mount location will be described in the log.
+
+Exemple: `//192.1.1.1/NAS/MYNAS` is mounted in `/mnt/MYNAS`
+
+## Limitations
+### Container based mount
+This smb mount is only mounted within the addon. It won't be available to other add-ons as long as you don't mount it.
+
+### Limitations on some virtual machines
+Some virtual machines limit access to external network
