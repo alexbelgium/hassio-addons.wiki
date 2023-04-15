@@ -28,10 +28,11 @@ This drive is only mounted within the addon. It won't be available to other add-
 Add-ons that support this option have the `networkdisks` option.
 
 ## How to fill options
-networkdisks: "//SERVER/SHARE" # optional, list of smb servers to mount, separated by commas
-cifsusername: "username" # optional, smb username, same for all smb shares
-cifspassword: "password" # optional, smb password
-cifsdomain: "domain" # optional, allow setting the domain for the smb share 
+- networkdisks: "//SERVER/SHARE" # optional, list of smb servers to mount, separated by commas
+- cifsusername: "username" # optional, smb username, same for all smb shares
+- cifspassword: "password" # optional, smb password
+- cifsdomain: "domain" # optional, allow setting the domain for the smb share
+- smbv1 : obsolete, the code will automatically try to connect with several smb versions, starting from the most secure
 
 ## How to use mounted drive
 The drive will be mounted on /mnt/DISKNAME. DISKNAME represents the last folder in the smb mount. The precise mount location will be described in the log.
