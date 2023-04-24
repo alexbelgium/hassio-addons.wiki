@@ -8,7 +8,9 @@ The script will add execution permissions, and convert CRLF to CR by itself so y
 
 # Examples
 
-## Example 1 : create cron job to say "hello" every hours on a Ubuntu-based addon
+<details>
+    <summary>Example 1 : create cron job to say "hello" every hours on a Ubuntu-based addon</summary>
+
 ```bash
 #!/usr/bin/env bashio
 echo "Starting script"
@@ -21,8 +23,11 @@ chmod 777 /etc/cron.hourly/hello
 # Starting cron
 service cron start & true
 ```
+</details>
 
-## Example 2 : modify script on the fly to add a parameter to the smb mount
+<details>
+    <summary>Example 2 : modify script on the fly to add a parameter to the smb mount</summary>
+
 ```bash
 #!/bin/bash
 echo "Starting script"
@@ -34,9 +39,13 @@ if ! grep -q "iocharset=utf8,rw" /etc/cont-init.d/92-smb_mounts.sh; then
 fi
 echo "... done"
 ```
+</details>
 
-## Example 3 : add graphic drivers on Alpine-based containers
+<details>
+    <summary>Example 3 : add graphic drivers on Alpine-based containers</summary>
+
 ```bash
 #!/usr/bin/env bashio
 apk add --no-cache mesa-dri-vc4 mesa-dri-swrast mesa-gbm xf86-video-fbdev >/dev/null
-``` 
+```
+</details>
