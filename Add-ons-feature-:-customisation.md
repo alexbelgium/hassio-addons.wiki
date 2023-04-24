@@ -5,3 +5,16 @@ You just need to create a folder named /config/addons_autoscripts/${slug}.sh, sl
 This will execute only once at startup (for example you can use it to install graphic drivers). If you need repeated runs, you need to use this script to install cron and set a job.
 
 The script will add execution permissions, and convert CRLF to CR by itself so you don't need to.
+
+Example 1 : create cron job to say "hello" every hours on a Ubuntu-based addon
+```bash
+#!/usr/bin/env bashio
+# Installing cron
+apt-get update
+apt-get install cron -yqq
+# Setting cron
+echo "echo \"hello\"" > /etc/cron.hourly/hello
+chmod 777 /etc/cron.hourly/cronupdate
+# Starting cron
+service cron start & true
+```
