@@ -1,4 +1,4 @@
-# Auto scripting feature
+## Auto scripting feature
 
 All add-ons include a feature to execute your own script when it is starting.
 
@@ -8,7 +8,7 @@ This will execute only once at startup (for example you can use it to install gr
 
 The script will add execution permissions, and convert CRLF to CR by itself so you don't need to.
 
-# Examples
+## Examples
 
 <details>
     <summary>Example 1 : create cron job to say "hello" every hours on a Ubuntu-based addon</summary>
