@@ -21,3 +21,14 @@ chmod 777 /etc/cron.hourly/hello
 # Starting cron
 service cron start & true
 ```
+
+## Example 2 : modify script on the fly to add a parameter to the smb mount
+```bash
+#!/bin/bash
+echo "Starting script"
+if ! grep -q "iocharset=utf8,rw" /etc/cont-init.d/92-smb_mounts.sh; then
+  echo "File needs modification"
+  sed -i "s|cifs -o \"rw,|cifs -o \"iocharset=utf8,rw,|g" /etc/cont-init.d/92-smb_mounts.sh
+fi
+echo "... done"
+```
