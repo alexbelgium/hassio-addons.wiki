@@ -26,9 +26,17 @@ service cron start & true
 ```bash
 #!/bin/bash
 echo "Starting script"
+sed -i "3a export WHOOGLE_URL_PREFIX=\'$(bashio::addon.ingress_entry)\'" /etc/cont-init.d/99-run.sh
+
 if ! grep -q "iocharset=utf8,rw" /etc/cont-init.d/92-smb_mounts.sh; then
   echo "File needs modification"
   sed -i "s|cifs -o \"rw,|cifs -o \"iocharset=utf8,rw,|g" /etc/cont-init.d/92-smb_mounts.sh
 fi
 echo "... done"
 ```
+
+## Example 3 : add graphic drivers on Alpine-based containers
+```bash
+#!/usr/bin/env bashio
+apk add --no-cache mesa-dri-vc4 mesa-dri-swrast mesa-gbm xf86-video-fbdev >/dev/null
+``` 
