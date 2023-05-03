@@ -19,11 +19,11 @@ Portainer can be used to execute custom commands in a docker container. It is an
 ## Extracting/adding files
 - Once within the container, you can copy files to an exposed HA folder (such as `/share`) to be able to extract those (for example for backup purposes)
 
-# Impact on your system
+# Tips and tricks
+
+## Impact on your system
 - There is no impact of installing, or running portainer
 - Installing manually a custom container will modify your HA status to an unsupported/unhealthy state. You will be blocked from upgrading Home Assistant and upgrading any Add-ons you may have. Stopping this custom container will reset the normal status
-
-# Tips and tricks
 
 ## Reset database
 Just change the password in your addon options and the database will be reset
