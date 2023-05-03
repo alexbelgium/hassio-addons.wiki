@@ -13,8 +13,9 @@ Portainer can be used to execute custom commands in a docker container. It is an
 - Increase the number of items per page to see all your addons
 ## Accessing a console within the container
 - Click on the symbol `>_` next to the name of your selected addon to open the console page
-- Either change the username, or more usually just click connect
+- Either change the username (default root), or more usually just click connect
 - Type your commands, you have full access to the terminal of this specific container (this does not affect other parts of your HA system)
+- Two text editors are included by default, see Tips & Tricks below
 ## Extracting/adding files
 - Once within the container, you can copy files to an exposed HA folder (such as `/share`) to be able to extract those (for example for backup purposes)
 
