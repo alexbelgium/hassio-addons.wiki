@@ -1,6 +1,7 @@
 Portainer can be used to execute custom commands in a docker container. It is an open-source lightweight management UI which allows you to easily manage a Docker host(s) or Docker swarm clusters.
 
 # Quick start
+## Installation
 - Add my repository using this link
 [![Add repository on my Home Assistant][repository-badge]][repository-url]
 - Install the portainer addon from my repo
@@ -10,9 +11,12 @@ Portainer can be used to execute custom commands in a docker container. It is an
 - Click on `Primary` in the environement (at the center of the page)
 - Click on `Containers` in the left menu bar
 - Increase the number of items per page to see all your addons
+## Accessing a console within the container
 - Click on the symbol `>_` next to the name of your selected addon to open the console page
 - Either change the username, or more usually just click connect
 - Type your commands, you have full access to the terminal of this specific container (this does not affect other parts of your HA system)
+## Extracting/adding files
+- Once within the container, you can copy files to an exposed HA folder (such as `/share`) to be able to extract those (for example for backup purposes)
 
 # Impact on your system
 - There is no impact of installing, or running portainer
