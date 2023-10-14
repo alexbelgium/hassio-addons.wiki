@@ -11,19 +11,7 @@ In this folder, you need to create a file named config.yaml that will contain th
 <details>
     <summary>Example 1 : add a TZ variable to your addon</summary>
 
-```bash
-#!/usr/bin/env bashio
-echo "Starting script"
-# Installing cron
-apt-get update
-apt-get install cron -yqq
-# Setting cron
-echo "echo \"hello\"" > /etc/cron.hourly/hello
-chmod 777 /etc/cron.hourly/hello
-# Starting cron
-service cron start & true
 ```yaml
-</details>
 ---
 #============================#
 # ALEXBELGIUM'S ENV INJECTOR #
@@ -37,4 +25,6 @@ service cron start & true
 
 # EXAMPLE of the format (you need to remove the # for it to become active)
 TZ: Europe/Paris
-```yaml
+```
+
+</details>
