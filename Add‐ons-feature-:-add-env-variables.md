@@ -2,9 +2,10 @@
 
 Most add-ons include a feature to add your custom environment variables execute when it is starting.
 
-You just need to create a folder named /config/addons_config/${slug}, slug corresponding to the "slug" value from the addon config.json in my repository. You don't have to search for it manually, as the exact path is described in the addon log when starting.
+The path is described in the starting log. To access it, you need to use my Filebrowser addon. Depending on the addon structure (old or new HA logic) you can look for the folder containing your addon name either in /addon_configs/XXX-name ; or in /homeassistant/addons_config/name. 
+If you have started the addon at least once , it will contain a config.yaml file.
 
-In this folder, you need to create a file named config.yaml that will contain the environment variables that you wish to add to the addon. It must respect the yaml format - to be sure you can use the site https://www.yamllint.com/ to check its validity. Here is a customizable example : https://github.com/alexbelgium/hassio-addons/blob/master/.templates/config.template
+In this file, you can set all the environment variables that you wish to add to the addon. It must respect the yaml format - to be sure you can use the site https://www.yamllint.com/ to check its validity. Here is a customizable example : https://github.com/alexbelgium/hassio-addons/blob/master/.templates/config.template
 
 ## Examples
 
