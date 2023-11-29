@@ -1,4 +1,4 @@
-The best way to manage ssl is to use a global nginx proxy : 
+The best way to manage ssl is to use a global nginx proxy (https://theprivatesmarthome.com/how-to/set-up-nginx-proxy-manager-in-home-assistant/) : 
 - Install the Nginx Proxy Manager" addon
 - Follow the instructions to generate the ssl certificate
 - Follow the instructions to map the ports supporting ssl to the current http ports
