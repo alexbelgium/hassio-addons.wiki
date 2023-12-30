@@ -8,6 +8,8 @@ This will execute only once at startup (for example you can use it to install gr
 
 The script will add execution permissions, and convert CRLF to CR by itself so you don't need to.
 
+You can use [bashio commands](https://github.com/hassio-addons/bashio) if you keep the default shebang
+
 ## Examples
 
 <details>
